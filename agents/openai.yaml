@@ -1,0 +1,6 @@
+interface:
+  display_name: "mvp定制简历工具"
+  short_description: "按岗位描述匹配真实经历，在 WPS 副本中标蓝修改，每种语言一页"
+  default_prompt: "使用 $mvp-resume-tool，根据本次岗位描述和我的真实经历定制 WPS 简历，先确认缺失信息。"
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,13 @@
+# Only ship the reviewed skill files.
+*
+!/.gitignore
+!/SKILL.md
+!/README.md
+!/agents/
+!/agents/openai.yaml
+!/references/
+!/references/bullet-bank.yaml
+!/references/maintenance.md
+!/references/wps.md
+!/scripts/
+!/scripts/resume.py
